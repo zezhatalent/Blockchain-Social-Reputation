@@ -1,0 +1,12 @@
+# Core analysis stack (Modules 1, 2, 3, 6)
+networkx>=3.1
+numpy>=1.24
+scikit-learn>=1.2
+
+# API server (Module 5)
+fastapi>=0.100
+uvicorn[standard]>=0.23
+
+# Reporting (docs/Project_Report.docx + figures)
+python-docx>=1.1
+matplotlib>=3.7
